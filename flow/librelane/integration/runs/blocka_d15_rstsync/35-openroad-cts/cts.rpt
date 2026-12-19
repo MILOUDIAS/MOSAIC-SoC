@@ -1,0 +1,20 @@
+Total number of Clock Roots: 6.
+Total number of Buffers Inserted: 850.
+Total number of Clock Subnets: 850.
+Total number of Sinks: 5595.
+Cells used:
+  gf180mcu_fd_sc_mcu7t5v0__clkbuf_8: 754
+  gf180mcu_fd_sc_mcu7t5v0__clkbuf_16: 100
+Dummys used:
+  gf180mcu_fd_sc_mcu7t5v0__clkbuf_2: 66
+  gf180mcu_fd_sc_mcu7t5v0__clkbuf_4: 46
+  gf180mcu_fd_sc_mcu7t5v0__clkbuf_8: 7
+  gf180mcu_fd_sc_mcu7t5v0__clkinv_1: 3
+  gf180mcu_fd_sc_mcu7t5v0__clkinv_2: 33
+  gf180mcu_fd_sc_mcu7t5v0__clkinv_3: 4
+  gf180mcu_fd_sc_mcu7t5v0__clkinv_4: 15
+  gf180mcu_fd_sc_mcu7t5v0__clkinv_8: 6
+  gf180mcu_fd_sc_mcu7t5v0__inv_1: 1
+  gf180mcu_fd_sc_mcu7t5v0__inv_2: 64
+  gf180mcu_fd_sc_mcu7t5v0__inv_3: 54
+  gf180mcu_fd_sc_mcu7t5v0__inv_4: 59

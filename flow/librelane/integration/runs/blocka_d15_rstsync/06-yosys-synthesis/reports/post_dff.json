@@ -1,0 +1,71 @@
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /mnt/fda14e36-49c8-4508-a4b0-f37189565cd9/Base/Chipathon_SSCS_PICO_2026/AMCSOC/MOSAIC-SOC-PRIVATE/flow/librelane/integration/runs/blocka_d15_rstsync/tmp/6bcb1230f4e545e7b8608a76db2fbc54.lib -liberty /mnt/fda14e36-49c8-4508-a4b0-f37189565cd9/Base/Chipathon_SSCS_PICO_2026/AMCSOC/MOSAIC-SOC-PRIVATE/flow/librelane/integration/runs/blocka_d15_rstsync/tmp/8d06c223faa148dfb22d5ac578c12e14.lib -liberty /mnt/fda14e36-49c8-4508-a4b0-f37189565cd9/Base/Chipathon_SSCS_PICO_2026/AMCSOC/MOSAIC-SOC-PRIVATE/flow/librelane/integration/runs/blocka_d15_rstsync/tmp/a545d02ca1fb4ce6904b24be7c4a5399.lib ",
+   "modules": {
+      "\\mosaic_block_a": {
+         "num_wires":         23708,
+         "num_wire_bits":     30432,
+         "num_pub_wires":     1880,
+         "num_pub_wire_bits": 8302,
+         "num_ports":         77,
+         "num_port_bits":     167,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         28499,
+         "num_submodules":       0,
+         "area":              373480.352000,
+         "sequential_area":    373234.489600,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 4519,
+            "$_AND_": 546,
+            "$_MUX_": 10971,
+            "$_NAND_": 642,
+            "$_NOR_": 539,
+            "$_NOT_": 642,
+            "$_ORNOT_": 590,
+            "$_OR_": 3870,
+            "$_XNOR_": 136,
+            "$_XOR_": 449,
+            "gf180mcu_fd_sc_mcu7t5v0__dffnq_1": 4,
+            "gf180mcu_fd_sc_mcu7t5v0__dffq_1": 4081,
+            "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1": 1331,
+            "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1": 175,
+            "gf180mcu_fd_sc_mcu7t5v0__icgtp_1": 4
+         }
+      }
+   },
+      "design": {
+         "num_wires":         23708,
+         "num_wire_bits":     30432,
+         "num_pub_wires":     1880,
+         "num_pub_wire_bits": 8302,
+         "num_ports":         77,
+         "num_port_bits":     167,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         28499,
+         "num_submodules":       0,
+         "area":              373480.352000,
+         "sequential_area":    373234.489600,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 4519,
+            "$_AND_": 546,
+            "$_MUX_": 10971,
+            "$_NAND_": 642,
+            "$_NOR_": 539,
+            "$_NOT_": 642,
+            "$_ORNOT_": 590,
+            "$_OR_": 3870,
+            "$_XNOR_": 136,
+            "$_XOR_": 449,
+            "gf180mcu_fd_sc_mcu7t5v0__dffnq_1": 4,
+            "gf180mcu_fd_sc_mcu7t5v0__dffq_1": 4081,
+            "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1": 1331,
+            "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1": 175,
+            "gf180mcu_fd_sc_mcu7t5v0__icgtp_1": 4
+         }
+      }
+}
+
