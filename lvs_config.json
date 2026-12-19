@@ -10,7 +10,7 @@
   "LVS_IGNORE": [],
   "LVS_SPICE_FILES": [],
   "LVS_VERILOG_FILES": [
-    "$UPRJ_ROOT/flow/librelane/experimental/runs/blocka_padframe_def/final/pnl/mosaic_block_a.pnl.v"
+    "$UPRJ_ROOT/flow/librelane/integration/runs/blocka_d15_rstsync/final/pnl/mosaic_block_a.pnl.v"
   ],
-  "LAYOUT_FILE": "$UPRJ_ROOT/flow/librelane/experimental/runs/blocka_padframe_def/final/gds/$TOP_LAYOUT.gds"
+  "LAYOUT_FILE": "$UPRJ_ROOT/flow/librelane/integration/runs/blocka_d15_rstsync/final/gds/$TOP_LAYOUT.gds"
 }
